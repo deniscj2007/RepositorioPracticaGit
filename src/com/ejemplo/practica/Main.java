@@ -6,6 +6,7 @@ public class Main {
 
 		System.out.println("Denis Carvajal Justiniano");
 		System.out.println("Proyecto Git inicial funcionando correctamente");
+		System.out.println("Este es un cambio que se va a ver reflejado en el segundo commit");
 	}
 
 }
